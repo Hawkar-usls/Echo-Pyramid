@@ -1,10 +1,10 @@
 {
-  "acknowledged_at": "2026-12-12T04:20:24.224958Z",
-  "batch_id": "32d5723ce21a722b7da0",
-  "last_sequence": 8,
+  "acknowledged_at": "2026-12-12T20:52:30.962471Z",
+  "batch_id": "6e17cf607f40b808b494",
+  "last_sequence": 9,
   "schema": "janus.beetle.inbox_ack.v1",
   "scientific_authority_delta": 0,
-  "sha256": "da77d9db8851b72e942c0696721fb618b70c233a3c36d7004adc65b43b533ac1",
+  "sha256": "3d2aff9ff3835ee3f5c4e260dd2ee331db840365b76e8797d4ca72707a4d329f",
   "status": "INBOX_DURABLE_UNVERIFIED__NOT_RUNTIME_CONSUMPTION",
   "target_repository": "Hawkar-usls/Echo-Pyramid"
 }
